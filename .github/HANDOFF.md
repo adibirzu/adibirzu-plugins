@@ -3,7 +3,7 @@
 Updated: 2026-12-14 from `main` at `1984180da490011044e164c8851d40f6c0a51900`. Facts below were read from the repo and GitHub on that date; anything not found is marked unknown.
 
 ## Purpose
-- Claude Code plugin marketplace: prod-ready and rlm plugins
+- Claude Code plugin marketplace with seven catalog plugins, some maintained here and some remote; the plugin table in README.md is the authoritative list
 - Repo: adibirzu/adibirzu-plugins (public); default branch `main`.
 
 ## Done
