@@ -3,7 +3,7 @@
 Updated: 2026-12-14 from `main` at `1984180da490011044e164c8851d40f6c0a51900`. Facts below were read from the repo and GitHub on that date; anything not found is marked unknown.
 
 ## Purpose
-- Claude Code plugin marketplace — prod-ready and rlm plugins
+- Claude Code plugin marketplace: prod-ready and rlm plugins
 - Repo: adibirzu/adibirzu-plugins (public); default branch `main`.
 
 ## Done
@@ -21,12 +21,17 @@ Updated: 2026-12-14 from `main` at `1984180da490011044e164c8851d40f6c0a51900`. F
 ## Branch and PR
 - Base: `main` at `1984180da490011044e164c8851d40f6c0a51900`.
 - Open PRs:
-  - #11 ci: bump cyclonedx-python-lib from 11.12.0 to 11.13.0 in /.github/ci in the ci-tools group (`dependabot/pip/dot-github/ci/ci-tools-a478a28c35`) https://github.com/adibirzu/adibirzu-plugins/pull/11
+  - #11 ci: bump cyclonedx-python-lib from 11.12.0 to 11.13.0 in /.github/ci in the ci-tools group (`dependabot/pip/dot-github/ci/ci-tools-a478a28c35`)
 - Open issues (up to 10):
   - none
 
 ## Resume
-- unknown: no package.json, Makefile, pyproject or check script found. Clone https://github.com/adibirzu/adibirzu-plugins.git and read the README.
+Run from the repository root (commands are in README.md, Development):
+```sh
+python3 -m unittest discover -s tests -v
+python3 plugins/coding-cicd-hardening/scripts/check_workflows.py .
+```
+Both need only the Python standard library.
 - CI workflows: ci.yml, sbom.yml.
 
 ## Do not repeat
@@ -39,4 +44,5 @@ Updated: 2026-12-14 from `main` at `1984180da490011044e164c8851d40f6c0a51900`. F
 ## Pointers
 - Status owner: unknown.
 - Other state files present: none.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- This file lives in `.github/` because the repo test `test_repository_holds_only_marketplace_content` allows only a fixed set of root entries.
+- Re-check with `python3 -I "<path-to-harness-library>/tools/hl-handoff-audit.py" --check --repo "<path-to-this-checkout>"`.
