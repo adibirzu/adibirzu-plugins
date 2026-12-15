@@ -130,6 +130,8 @@ python3 plugins/coding-cicd-hardening/scripts/check_workflows.py .
 
 Both need only the Python standard library. See [CONTRIBUTING.md](CONTRIBUTING.md) for the pull request checklist and [SECURITY.md](SECURITY.md) to report a vulnerability.
 
+Agent handoff state for the next session is in [.github/HANDOFF.md](.github/HANDOFF.md).
+
 ## License
 
 MIT. See [LICENSE](LICENSE). Remote plugins are licensed by their own repositories.
